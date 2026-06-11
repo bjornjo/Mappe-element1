@@ -1,42 +1,45 @@
-# Post 2: BSU (uten vervekode — tillitsbygger)
+# Post 2: BSU (uten kode — engasjement)
 
-**Tittel:** Staten gir deg penger. Henter du dem?
-**Varighet:** ~32 sek
-**CTA-type:** Spørsmål til seeren (engasjement-post)
+**Konsept:** Vikingen som ikke fikk skattefradrag
+**Varighet:** ~30 sek
+**CTA-type:** Spørsmål til seeren
 
-## Manus (voiceover)
+## Higgsfield-prompt (hovedvisual)
 
-Er du under 34 og betaler skatt? Da ligger det penger og venter på deg som mange aldri henter.
+> A viking warrior in full armor sitting alone at a tiny modern office desk inside a dark empty bank vault, filling out paper forms by candlelight, looking defeated, cinematic moody lighting, hyperrealistic, slow push-in
 
-Det heter BSU. Du sparer inntil 27 500 i året, og staten kutter skatten din med ti prosent av det du sparte. Sparer du fullt, er det 2 750 kr rett tilbake. Hvert år.
+9:16, 5 sek.
 
-I tillegg gir BSU-kontoen den høyeste renta banken din tilbyr. Ofte rundt fem prosent. Brukskontoen din gir deg, hva, null komma én?
+## Manus (voiceover — deadpan)
 
-Eneste haken: pengene skal gå til bolig, og du kan ikke eie bolig fra før.
+Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag.
 
-Sparer du i BSU allerede, eller visste du ikke om dette? Si ifra i kommentarfeltet.
+Det får du.
+
+Det heter BSU. Du er under 34, du betaler skatt, du sparer inntil 27 500 i året. Staten kutter skatten din med 2 750. Hvert år. For å spare til noe du uansett skal kjøpe.
+
+I tillegg får du bankens beste rente. Vikingen fikk null. Han hadde ikke engang konto.
+
+Eneste krav: pengene skal til bolig, og du kan ikke eie bolig fra før.
+
+Har du BSU, eller er du vikingen?
 
 ## Tekst-overlay
 
-| Tid | Tekst på skjerm |
+| Tid | Tekst |
 |---|---|
-| 0–4s | Under 34 + betaler skatt? |
-| 4–7s | Staten skylder deg penger |
-| 7–12s | BSU: spar inntil **27 500/år** *(grønn)* |
-| 12–16s | → **2 750 kr** rett av skatten. Hvert år. |
-| 16–21s | + bankens beste rente (~5 %) |
-| 21–25s | Brukskontoen din: 0,1 % |
-| 25–28s | Haken: pengene skal til bolig |
-| 28–32s | Har du BSU? 👇 |
-
-## Bakgrunn
-
-Kremfarget flate, eller rolig klipp av nøkler/dørhåndtak i naturlig lys (bolig-hint uten å være på nesa).
+| 0–4s | plyndret 3 kongedømmer |
+| 4–7s | fikk aldri skattefradrag |
+| 7–10s | det får du |
+| 10–16s | BSU: 27 500/år → 2 750 rett av skatten |
+| 16–21s | + bankens beste rente |
+| 21–25s | vikingen hadde ikke engang konto |
+| 25–30s | har du BSU, eller er du vikingen? 👇 |
 
 ## Caption
 
-2 750 kr i året for å spare til noe du uansett skal kjøpe. #bsu #sparing #ungøkonomi
+vikingen valgte feil århundre. #bsu #sparing #viking
 
 ## ElevenLabs test-tekst
 
-> Er du under 34 og betaler skatt? Da ligger det penger og venter på deg som mange aldri henter. Det heter BSU. Du sparer inntil tjuesju tusen fem hundre i året, og staten kutter skatten din med ti prosent av det du sparte.
+> Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag. Det får du. Det heter BSU. Du er under 34, du betaler skatt, du sparer inntil tjuesju tusen fem hundre i året. Staten kutter skatten din med to tusen sju hundre og femti. Hvert år.

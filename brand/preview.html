@@ -3,137 +3,113 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kronevis — brand preview</title>
+<title>Kronekaos — concept board</title>
 <style>
-  :root {
-    --cream: #FAF6EF;
-    --ink: #1A1A1A;
-    --green: #1F5C45;
-  }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
-    background: #ECE7DD;
-    color: var(--ink);
+    background: #0D0D0F;
+    color: #F2F0EB;
     padding: 48px 24px;
   }
-  h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; text-align: center; }
-  .sub { text-align: center; color: #6b675f; margin: 8px 0 40px; font-size: 15px; }
-  .row {
-    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
-  }
+  h1 { font-size: 34px; font-weight: 900; letter-spacing: -1px; text-align: center; }
+  .sub { text-align: center; color: #8a8782; margin: 10px 0 44px; font-size: 15px; }
+  .row { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
   .phone {
     width: 270px; height: 480px;
-    background: var(--cream);
     border-radius: 28px;
-    border: 6px solid var(--ink);
-    position: relative;
-    overflow: hidden;
-    display: flex; flex-direction: column;
-    box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+    border: 5px solid #2a2a2e;
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    box-shadow: 0 16px 48px rgba(0,0,0,0.6);
   }
-  .frame {
-    flex: 1;
-    display: flex; flex-direction: column; justify-content: center;
-    padding: 28px 24px 90px;
+  /* "video still" mood backgrounds */
+  .bg1 { background: linear-gradient(180deg, #f4a93c 0%, #c96b2e 35%, #2e4a4f 75%, #15262b 100%); }
+  .bg2 { background: radial-gradient(ellipse at 50% 30%, #4a3a20 0%, #1c1612 60%, #0a0807 100%); }
+  .bg3 { background: radial-gradient(ellipse at 50% 20%, #3a4a6b 0%, #1a2236 55%, #0b0e18 100%); }
+  .scene {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 84px; opacity: 0.95;
+    text-shadow: 0 8px 30px rgba(0,0,0,0.5);
   }
+  .coins { position: absolute; font-size: 20px; opacity: 0.85; }
   .overlay {
+    position: relative;
+    text-align: center;
+    padding: 0 18px 110px;
     font-weight: 900;
-    font-size: 30px;
-    line-height: 1.15;
-    letter-spacing: -0.8px;
+    font-size: 27px;
+    line-height: 1.2;
+    color: #fff;
+    letter-spacing: -0.5px;
+    text-shadow:
+      -2px -2px 0 #000, 2px -2px 0 #000,
+      -2px 2px 0 #000, 2px 2px 0 #000,
+      0 4px 12px rgba(0,0,0,0.6);
+    text-transform: lowercase;
   }
-  .overlay .hl { color: var(--green); }
-  .overlay .box {
-    background: var(--green); color: var(--cream);
-    padding: 2px 10px; border-radius: 8px; display: inline-block;
-    margin-top: 6px;
-  }
-  .overlay .ul {
-    text-decoration: underline;
-    text-decoration-color: var(--green);
-    text-decoration-thickness: 5px;
-    text-underline-offset: 5px;
-  }
-  .small { font-size: 17px; font-weight: 600; color: #57534a; margin-top: 14px; letter-spacing: 0; }
   .ui {
     position: absolute; bottom: 0; left: 0; right: 0;
     padding: 14px 18px;
-    font-size: 12.5px; color: #57534a;
-    border-top: 1px solid rgba(26,26,26,0.08);
-    background: rgba(250,246,239,0.92);
+    font-size: 12px; color: #cfcdc7;
+    background: linear-gradient(transparent, rgba(0,0,0,0.75));
   }
-  .handle { font-weight: 800; color: var(--ink); }
-  .label {
-    text-align: center; margin-top: 14px; font-size: 13.5px; color: #6b675f; max-width: 270px;
-  }
+  .handle { font-weight: 800; color: #fff; }
+  .label { text-align: center; margin-top: 14px; font-size: 13.5px; color: #8a8782; max-width: 270px; line-height: 1.5; }
+  .label strong { color: #F2F0EB; }
   .col { display: flex; flex-direction: column; align-items: center; }
-  .palette { display: flex; gap: 12px; justify-content: center; margin: 48px 0 0; }
-  .chip { text-align: center; font-size: 12px; color: #6b675f; }
-  .chip div:first-child {
-    width: 72px; height: 44px; border-radius: 10px; margin-bottom: 6px;
-    border: 1px solid rgba(0,0,0,0.1);
+  .vo {
+    margin-top: 8px; font-style: italic; font-size: 12.5px; color: #6e6b65;
+    max-width: 260px; text-align: center;
   }
 </style>
 </head>
 <body>
 
-<h1>Kronevis</h1>
-<p class="sub">Tekst-overlay-stil · 9:16 · krem + skoggrønn · maks 6 ord per kort</p>
+<h1>KRONEKAOS</h1>
+<p class="sub">absurde visuals · deadpan voiceover · ekte tips — konsept-board, visualsene lages i Higgsfield (Kling 3.0)</p>
 
 <div class="row">
 
   <div class="col">
-    <div class="phone">
-      <div class="frame">
-        <div class="overlay">
-          Du trenger<br>
-          <span class="box">500 kr.</span><br>
-          Og tid.
-        </div>
-        <div class="small">— ikke 10 000 i måneden</div>
-      </div>
-      <div class="ui"><span class="handle">@kronevis</span> · Regnestykket banken aldri viser deg 🎵 soft piano</div>
+    <div class="phone bg1">
+      <div class="scene">🫎</div>
+      <div class="coins" style="top:8%; left:18%">🪙</div>
+      <div class="coins" style="top:16%; left:64%">🪙</div>
+      <div class="coins" style="top:28%; left:38%">🪙</div>
+      <div class="coins" style="top:12%; left:82%">🪙</div>
+      <div class="overlay">dette er en elg</div>
+      <div class="ui"><span class="handle">@kronekaos</span> · elgen sparer ikke. du kan.</div>
     </div>
-    <p class="label"><strong>Post 1 · Fondssparing</strong><br>Hook-kortet. Beløpet i grønn boks, står alene ett beat.</p>
+    <p class="label"><strong>Post 1 · Renters rente</strong><br>Elg i fjord, gullmynter regner. Elgen bryr seg ikke.</p>
+    <p class="vo">«Dette er en elg. Elgen har ingen plan. Du er ikke en elg.»</p>
   </div>
 
   <div class="col">
-    <div class="phone">
-      <div class="frame">
-        <div class="overlay">
-          <span class="hl">2 750 kr</span><br>
-          rett av skatten.<br>
-          <span class="ul">Hvert år.</span>
-        </div>
-        <div class="small">BSU · for deg under 34</div>
-      </div>
-      <div class="ui"><span class="handle">@kronevis</span> · Henter du pengene staten skylder deg? 🎵 lo-fi</div>
+    <div class="phone bg2">
+      <div class="scene">🪓</div>
+      <div class="coins" style="bottom:35%; left:30%; font-size:30px;">🕯️</div>
+      <div class="coins" style="bottom:32%; right:26%; font-size:34px;">📄</div>
+      <div class="overlay">plyndret 3 kongedømmer.<br>fikk aldri skattefradrag.</div>
+      <div class="ui"><span class="handle">@kronekaos</span> · vikingen valgte feil århundre</div>
     </div>
-    <p class="label"><strong>Post 2 · BSU</strong><br>Tall-kortet. Grønt tall + grønn understrek på punchline.</p>
+    <p class="label"><strong>Post 2 · BSU</strong><br>Viking ved kontorpult i tomt bankhvelv, fyller ut skjemaer i stearinlys.</p>
+    <p class="vo">«Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag. Det får du.»</p>
   </div>
 
   <div class="col">
-    <div class="phone">
-      <div class="frame">
-        <div class="overlay">
-          50 kr/år.<br>
-          <span class="small" style="font-size:22px; font-weight:800; color:#57534a;">eller</span><br>
-          <span class="box">2 250 kr/år.</span>
-        </div>
-        <div class="small">samme penger · 4 min jobb</div>
-      </div>
-      <div class="ui"><span class="handle">@kronevis</span> · #reklame · kode i bio = 300 kr til oss begge</div>
+    <div class="phone bg3">
+      <div class="scene">💤</div>
+      <div class="coins" style="bottom:38%; left:22%; font-size:30px;">💶</div>
+      <div class="coins" style="bottom:34%; right:20%; font-size:30px;">🛏️</div>
+      <div class="overlay">pengene dine.<br>de sover.</div>
+      <div class="ui"><span class="handle">@kronekaos</span> · #reklame · kode i bio = 300 kr til oss begge</div>
     </div>
-    <p class="label"><strong>Post 3 · Renter</strong><br>Kontrast-kortet. Kode kun i bio + caption, merket #reklame.</p>
+    <p class="label"><strong>Post 3 · Renter (med Kron)</strong><br>Pengesedler i bittesmå senger i et mørkt bankhvelv. Én snorker.</p>
+    <p class="vo">«Dette er pengene dine. De sover. Til null komma én prosent. Vekk dem.»</p>
   </div>
 
-</div>
-
-<div class="palette">
-  <div class="chip"><div style="background:#FAF6EF"></div>Krem #FAF6EF</div>
-  <div class="chip"><div style="background:#1A1A1A"></div>Ink #1A1A1A</div>
-  <div class="chip"><div style="background:#1F5C45"></div>Skoggrønn #1F5C45</div>
 </div>
 
 </body>

@@ -1,44 +1,44 @@
-# Post 3: Renter (MED vervekode — merkes #reklame)
+# Post 3: Renter / brukskonto (MED Kron-nevnelse — merkes #reklame)
 
-**Tittel:** Banken håper du scroller forbi
-**Varighet:** ~38 sek
-**CTA-type:** Kron-nevnelse, kode i bio
+**Konsept:** Pengene som sover
+**Varighet:** ~32 sek
+**CTA-type:** Kron, tørt og personlig. Kode i bio.
 
-## Manus (voiceover)
+## Higgsfield-prompt (hovedvisual)
 
-Banken din elsker at du ikke ser denne videoen.
+> Hundreds of Norwegian banknotes tucked into tiny beds with tiny blankets and pillows, sleeping peacefully in rows inside a giant dim bank vault, one banknote snoring, surreal, cinematic, soft moonlight, hyperrealistic macro shot
 
-Sjekk hva du har på brukskonto akkurat nå. La oss si 50 000. Der får du kanskje null komma én prosent rente. Det er 50 kr i året. En kebab.
+9:16, 5 sek.
 
-Samme 50 000 på en høyrentekonto? Fire og en halv prosent er vanlig. Det er 2 250 kr i året. For å flytte penger fra én konto til en annen. Det tar fire minutter.
+## Manus (voiceover — deadpan)
 
-Så her er oppsettet mitt: buffer på høyrentekonto, alt over det rett i indeksfond hver måned.
+Dette er pengene dine. De sover.
 
-Selv bruker jeg Kron til fondsdelen. Koden i bioen gir oss begge 300 kr i startbonus, helt valgfritt.
+De ligger på brukskontoen din til null komma én prosent rente. 50 000 kr gir deg 50 kr i året. Det er en kebab. Uten dressing.
 
-Men uansett hva du velger: ikke la pengene ligge og sove til null komma én.
+De samme pengene på en høyrentekonto gir 2 250 i året. Å flytte dem tar fire minutter. Pengene merker ingenting. De bare våkner rikere.
+
+Oppsettet mitt er buffer på høyrentekonto, resten i indeksfond hver måned. Jeg bruker Kron til fondsdelen. Koden i bio gir oss begge 300 kr. Pengene i senga får ingenting.
+
+Vekk dem.
 
 ## Tekst-overlay
 
-| Tid | Tekst på skjerm |
+| Tid | Tekst |
 |---|---|
-| 0–4s | Banken håper du scroller forbi |
-| 4–9s | 50 000 på brukskonto = 0,1 % |
-| 9–12s | = **50 kr/år.** En kebab. |
-| 12–17s | Høyrentekonto: 4,5 % = **2 250 kr/år** *(grønn)* |
-| 17–21s | Samme penger. 4 minutter jobb. |
-| 21–27s | Oppsettet: buffer → høyrente, resten → fond |
-| 27–32s | Jeg bruker Kron · kode i bio = **300 kr** til oss begge |
-| 32–38s | Ikke la pengene sove til 0,1 % |
-
-## Bakgrunn
-
-Kremfarget flate, eller mynter/sedler på lyst trebord, mykt lys.
+| 0–4s | pengene dine. de sover. |
+| 4–9s | brukskonto: 0,1 % |
+| 9–13s | 50 000 → 50 kr/år. en kebab. |
+| 13–18s | høyrentekonto: 2 250/år |
+| 18–22s | 4 minutter jobb |
+| 22–27s | buffer → høyrente, resten → fond |
+| 27–30s | kron · kode i bio · 300 kr til oss begge |
+| 30–32s | vekk dem. |
 
 ## Caption
 
-Forskjellen på 50 kr og 2 250 kr i året er fire minutter. Kode i bio gir oss begge 300 kr hos Kron. #reklame #sparing #renter
+pengene dine har sovet lenge nok. kode i bio = 300 kr til oss begge hos Kron. #reklame #sparing #renter
 
 ## ElevenLabs test-tekst
 
-> Banken din elsker at du ikke ser denne videoen. Sjekk hva du har på brukskonto akkurat nå. La oss si femti tusen. Der får du kanskje null komma én prosent rente. Det er femti kroner i året. En kebab.
+> Dette er pengene dine. De sover. De ligger på brukskontoen din til null komma én prosent rente. Femti tusen kroner gir deg femti kroner i året. Det er en kebab. Uten dressing.

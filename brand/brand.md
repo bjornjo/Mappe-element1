@@ -1,54 +1,56 @@
-# Brand: norsk spare-konto (faceless)
+# Brand: Kronekaos (arbeidstittel)
 
-## Kjerne
+## Konsept
 
-**Følelse:** Ambisiøs men ekte. Driver mot noe, men starter fra virkeligheten.
-**Løfte til følgeren:** Du skal alltid sitte igjen med noe konkret du kan gjøre i dag.
-**Aldri:** nedlatende, uoppnåelig, selgende.
+**Absurde cinematiske AI-visuals. Knusktørr voiceover. Ekte spare-tips.**
+
+Visuelt: fullstendig kaos. En elg i en fjord mens det regner gullmynter. En viking som gråter i et tomt bankhvelv. Verbalt: rolig, tørr, nesten kjedelig stemme som leverer råd som faktisk stemmer. Kontrasten ER brandet.
+
+Dette er et indie-prosjekt, ikke en merkevare. Det skal se ut som én person med for mye kreativ frihet og et Higgsfield-abonnement. Fordi det er det det er.
+
+## Følelse
+
+- Ambisiøs men ekte — rådene er alltid solide, det er bare innpakningen som er gal
+- Aldri annonse-vibe: ingen polert grafikk, ingen «visste du at»-energi, ingen stockfoto-smil
+- Humoren er deadpan, aldri harry. Vi forklarer ikke vitsen.
 
 ## Navneforslag
 
-| Navn | Hvorfor |
+| Navn | Vibe |
 |---|---|
-| **Kronevis** | «Krone for krone» — norsk, enkelt, sier hele filosofien i ett ord |
-| **Spart** | Kort, selvsikkert, funker som hashtag (#spart) |
-| **Rolige penger** | Nordisk ro + kontroll, skiller seg fra hype-finans |
+| **Kronekaos** | Sier alt. Kaos + krone. @kronekaos |
+| **Fjordfond** | Absurd norsk, lett å huske |
+| **Pengeelgen** | Hvis elgen blir gjennomgangsfigur — maskot-potensial |
 
-Anbefaling: **Kronevis** (@kronevis). Lett å si, lett å huske, ledig følelse.
+## Format
 
-## Visuell identitet
+- 9:16, 20–35 sekunder (kortere enn før — visualsene bærer mer)
+- **Higgsfield (Kling 3.0) genererer hovedvisualet** — ett surrealistisk scenario per video
+- Voiceover: deadpan, rolig tempo, som en naturdokumentar om noe helt feil
+- Tekst-overlay: TikTok-native stil — hvit chunky tekst med svart kant, midt på skjermen, ikke polert design
+- Ingen logo, ingen intro, ingen «hei folkens»
 
-| Element | Valg |
-|---|---|
-| Bakgrunn | Krem `#FAF6EF` — varm, ikke steril hvit |
-| Tekst | Nesten-svart `#1A1A1A` |
-| Aksent | Skoggrønn `#1F5C45` — ett nøkkelord per skjermbilde får denne fargen |
-| Tall-highlight | Grønn understrek eller grønn boks bak beløp |
-| Font | Tykk geometrisk sans-serif. Gratis: **Clash Display** (fontshare.com) eller **Inter Black** |
-| Layout | Mye luft. Maks 6 ord synlig om gangen. Tekst midt i øvre 2/3 (nedre 1/3 dekkes av caption/UI) |
+## Visuell oppskrift per video
 
-## Video-format (standard)
+1. **Åpningsbilde = hooken.** Det absurde scenariet vises umiddelbart, ingen oppbygging
+2. Voiceover starter etter ~1 sekund med en tørr konstatering
+3. Tipset leveres mens kaoset fortsetter i bakgrunnen
+4. Slutten: ett beat stillhet, så punchline eller CTA
 
-- 9:16, 30–40 sekunder
-- Rolig bakgrunn: kremfarget flate, subtil papir-tekstur, eller langsom stock-pan (kaffe, vindu, notatbok)
-- Stor tekst synkronisert med voiceover, 2–5 ord per «kort»
-- Tall får alltid grønn highlight og står alene på skjermen ett beat
-- Ingen raske klipp, ingen memes, ingen emoji-spam
+## Stemme (ElevenLabs)
 
-## Lyd
+- Norsk, rolig, litt dyp — dokumentar-energi, IKKE reklame-energi
+- `stability: 0.70` (jevnere = tørrere), `style: 0.10`
+- Aldri utropstegn i manus. Deadpan dør med entusiasme.
 
-- ElevenLabs, norsk stemme, varm og rolig — ikke radioreklame-energi
-- `stability: 0.55`, `style: 0.20`
-- Bakgrunnsmusikk: lo-fi/soft piano på -20dB under stemmen (CapCut-biblioteket)
+## CTA-strategi (uendret — beskytter reach)
 
-## CTA-strategi (viktig for reach)
-
-- Vervekoden bor i **bio**, ikke i hver video
-- Rotasjon: av 3 videoer har **1** eksplisitt Kron-nevnelse, **2** slutter med «Følg for mer» eller et spørsmål
-- Videoer med kode merkes **#reklame** (norsk lov, og det bygger faktisk tillit)
-- Kron-nevnelsen er alltid personlig («jeg sparer i Kron»), aldri imperativ («DU MÅ laste ned»)
+- Vervekoden bor i **bio**
+- Kun 1 av 3 videoer nevner Kron, alltid tørt og personlig: «Jeg bruker Kron. Koden i bio gir oss begge 300 kr. Elgen får ingenting.»
+- Videoer med kode merkes **#reklame** i caption
+- De to andre videoene slutter med punchline eller spørsmål
 
 ## Tone-sjekk før publisering
 
-Les manuset høyt. Hvis det høres ut som en bankreklame: skriv om.
-Hvis det høres ut som en venn som forteller deg noe de skulle ønske de visste tidligere: publiser.
+Hvis videoen kunne vært laget av en bank: lag den på nytt.
+Hvis du humrer mens du redigerer: publiser.
