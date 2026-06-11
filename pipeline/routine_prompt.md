@@ -65,7 +65,9 @@ Accept: application/vnd.github+json
 
 Dekod base64-innholdet. Finn hvilke emner som er brukt de siste 7 dagene.
 
-### Steg 2 – Velg 3 emner for i dag
+### Steg 2 – Velg emner for i dag
+
+**Volum i oppstartsfasen: 1 manus per dag.** Øk til 3 først når formatet er validert og redigeringsflyten er rask.
 
 Velg fra denne listen basert på hva som er minst brukt nylig:
 
@@ -104,10 +106,10 @@ VARIGHET: [estimert sekunder]
 Manusteksten skal:
 - Åpne med en hook (tall, spørsmål, eller overraskende påstand)
 - Ha 2–3 konkrete, nyttige poeng i midten
-- Avslutte med én av disse CTA-variantene (velg tilfeldig):
-  - «Last ned Kron og bruk koden ${KRON_REFERRAL_CODE}, da får vi begge en liten bonus.»
-  - «Start sparingen i dag med Kron-appen. Skriv inn ${KRON_REFERRAL_CODE} ved registrering og kom i gang gratis.»
-  - «Kron gjør det enkelt å starte. Søk opp appen og skriv inn ${KRON_REFERRAL_CODE}.»
+- Avslutte med riktig CTA-type. **Rotasjon: kun 1 av 3 manus nevner Kron** – de to andre bygger tillit. Sjekk topic_log.json: hvis de to siste manusene hadde Kron-CTA, bruk en tillits-CTA i dag.
+  - **Kron-CTA** (maks 1 av 3, alltid personlig, aldri imperativ): «Selv bruker jeg Kron til fondsdelen. Koden i bioen gir oss begge 300 kr i startbonus, helt valgfritt.» Manus med denne merkes `#reklame` i caption.
+  - **Tillits-CTA-er** (de to andre): «Følg, så viser jeg deg hvordan du setter det opp.» / et direkte spørsmål til seeren som inviterer til kommentar.
+  - Vervekoden ${KRON_REFERRAL_CODE} bor i bio – aldri les den opp i voiceover.
 
 ### Steg 4 – Lagre scripts til GitHub
 
@@ -156,7 +158,9 @@ Content-Type: application/json
 Responsen er rå MP3-data. Base64-enkod og push til:
 `content/[DATO]/audio_[NN]_[emne].mp3`
 
-### Steg 6 – Generer B-roll-video via Higgsfield
+### Steg 6 – Generer B-roll-video via Higgsfield (VALGFRITT – hopp over i oppstartsfasen)
+
+Standard videoformat er stor tekst-overlay på rolig kremfarget bakgrunn (settes i CapCut, se `brand/brand.md`). Higgsfield brukes kun som supplement når `HIGGSFIELD_API_KEY` er satt. Hvis variabelen mangler: hopp over dette steget uten feil.
 
 For hvert manus, kall Higgsfield Kling 3.0:
 

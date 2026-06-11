@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kronevis — brand preview</title>
+<style>
+  :root {
+    --cream: #FAF6EF;
+    --ink: #1A1A1A;
+    --green: #1F5C45;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
+    background: #ECE7DD;
+    color: var(--ink);
+    padding: 48px 24px;
+  }
+  h1 { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; text-align: center; }
+  .sub { text-align: center; color: #6b675f; margin: 8px 0 40px; font-size: 15px; }
+  .row {
+    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+  }
+  .phone {
+    width: 270px; height: 480px;
+    background: var(--cream);
+    border-radius: 28px;
+    border: 6px solid var(--ink);
+    position: relative;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.12);
+  }
+  .frame {
+    flex: 1;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 28px 24px 90px;
+  }
+  .overlay {
+    font-weight: 900;
+    font-size: 30px;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+  }
+  .overlay .hl { color: var(--green); }
+  .overlay .box {
+    background: var(--green); color: var(--cream);
+    padding: 2px 10px; border-radius: 8px; display: inline-block;
+    margin-top: 6px;
+  }
+  .overlay .ul {
+    text-decoration: underline;
+    text-decoration-color: var(--green);
+    text-decoration-thickness: 5px;
+    text-underline-offset: 5px;
+  }
+  .small { font-size: 17px; font-weight: 600; color: #57534a; margin-top: 14px; letter-spacing: 0; }
+  .ui {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 14px 18px;
+    font-size: 12.5px; color: #57534a;
+    border-top: 1px solid rgba(26,26,26,0.08);
+    background: rgba(250,246,239,0.92);
+  }
+  .handle { font-weight: 800; color: var(--ink); }
+  .label {
+    text-align: center; margin-top: 14px; font-size: 13.5px; color: #6b675f; max-width: 270px;
+  }
+  .col { display: flex; flex-direction: column; align-items: center; }
+  .palette { display: flex; gap: 12px; justify-content: center; margin: 48px 0 0; }
+  .chip { text-align: center; font-size: 12px; color: #6b675f; }
+  .chip div:first-child {
+    width: 72px; height: 44px; border-radius: 10px; margin-bottom: 6px;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+</style>
+</head>
+<body>
+
+<h1>Kronevis</h1>
+<p class="sub">Tekst-overlay-stil · 9:16 · krem + skoggrønn · maks 6 ord per kort</p>
+
+<div class="row">
+
+  <div class="col">
+    <div class="phone">
+      <div class="frame">
+        <div class="overlay">
+          Du trenger<br>
+          <span class="box">500 kr.</span><br>
+          Og tid.
+        </div>
+        <div class="small">— ikke 10 000 i måneden</div>
+      </div>
+      <div class="ui"><span class="handle">@kronevis</span> · Regnestykket banken aldri viser deg 🎵 soft piano</div>
+    </div>
+    <p class="label"><strong>Post 1 · Fondssparing</strong><br>Hook-kortet. Beløpet i grønn boks, står alene ett beat.</p>
+  </div>
+
+  <div class="col">
+    <div class="phone">
+      <div class="frame">
+        <div class="overlay">
+          <span class="hl">2 750 kr</span><br>
+          rett av skatten.<br>
+          <span class="ul">Hvert år.</span>
+        </div>
+        <div class="small">BSU · for deg under 34</div>
+      </div>
+      <div class="ui"><span class="handle">@kronevis</span> · Henter du pengene staten skylder deg? 🎵 lo-fi</div>
+    </div>
+    <p class="label"><strong>Post 2 · BSU</strong><br>Tall-kortet. Grønt tall + grønn understrek på punchline.</p>
+  </div>
+
+  <div class="col">
+    <div class="phone">
+      <div class="frame">
+        <div class="overlay">
+          50 kr/år.<br>
+          <span class="small" style="font-size:22px; font-weight:800; color:#57534a;">eller</span><br>
+          <span class="box">2 250 kr/år.</span>
+        </div>
+        <div class="small">samme penger · 4 min jobb</div>
+      </div>
+      <div class="ui"><span class="handle">@kronevis</span> · #reklame · kode i bio = 300 kr til oss begge</div>
+    </div>
+    <p class="label"><strong>Post 3 · Renter</strong><br>Kontrast-kortet. Kode kun i bio + caption, merket #reklame.</p>
+  </div>
+
+</div>
+
+<div class="palette">
+  <div class="chip"><div style="background:#FAF6EF"></div>Krem #FAF6EF</div>
+  <div class="chip"><div style="background:#1A1A1A"></div>Ink #1A1A1A</div>
+  <div class="chip"><div style="background:#1F5C45"></div>Skoggrønn #1F5C45</div>
+</div>
+
+</body>
+</html>
