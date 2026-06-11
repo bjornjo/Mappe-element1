@@ -3,111 +3,193 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kronekaos — concept board</title>
+<title>Faceless finansinfluencer — content preview</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Inter", -apple-system, "Segoe UI", sans-serif;
-    background: #0D0D0F;
-    color: #F2F0EB;
+    background: #F5F4F0;
+    color: #1A1A1A;
     padding: 48px 24px;
   }
-  h1 { font-size: 34px; font-weight: 900; letter-spacing: -1px; text-align: center; }
-  .sub { text-align: center; color: #8a8782; margin: 10px 0 44px; font-size: 15px; }
-  .row { display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; }
+  h1 { font-size: 26px; font-weight: 900; letter-spacing: -0.5px; text-align: center; color: #1A1A1A; }
+  .sub { text-align: center; color: #888; margin: 10px 0 44px; font-size: 14px; }
+  .row { display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+
+  /* Phone shell */
   .phone {
-    width: 270px; height: 480px;
-    border-radius: 28px;
-    border: 5px solid #2a2a2e;
+    width: 260px; height: 462px;
+    border-radius: 36px;
+    border: 8px solid #1A1A1A;
     position: relative; overflow: hidden;
-    display: flex; flex-direction: column; justify-content: flex-end;
-    box-shadow: 0 16px 48px rgba(0,0,0,0.6);
+    box-shadow: 0 20px 56px rgba(0,0,0,0.18);
+    display: flex; flex-direction: column;
+    background: #111;
   }
-  /* "video still" mood backgrounds */
-  .bg1 { background: linear-gradient(180deg, #f4a93c 0%, #c96b2e 35%, #2e4a4f 75%, #15262b 100%); }
-  .bg2 { background: radial-gradient(ellipse at 50% 30%, #4a3a20 0%, #1c1612 60%, #0a0807 100%); }
-  .bg3 { background: radial-gradient(ellipse at 50% 20%, #3a4a6b 0%, #1a2236 55%, #0b0e18 100%); }
-  .scene {
-    position: absolute; inset: 0;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 84px; opacity: 0.95;
-    text-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  /* Simulated video backgrounds */
+  .bg-portfolio {
+    background: linear-gradient(160deg, #0f1c14 0%, #162b1e 40%, #0d1710 100%);
   }
-  .coins { position: absolute; font-size: 20px; opacity: 0.85; }
-  .overlay {
-    position: relative;
+  .bg-mistake {
+    background: linear-gradient(160deg, #1a1410 0%, #231c15 50%, #111 100%);
+  }
+  .bg-system {
+    background: linear-gradient(160deg, #101520 0%, #161e30 50%, #0c1018 100%);
+  }
+
+  /* Fake "screen glow" overlay */
+  .screen-glow {
+    position: absolute;
+    border-radius: 12px;
+    opacity: 0.85;
+  }
+  /* Chart lines for portfolio post */
+  .chart {
+    position: absolute;
+    bottom: 160px; left: 20px; right: 20px; height: 100px;
+  }
+  .chart svg { width: 100%; height: 100%; }
+
+  /* Overlay text — TikTok native style */
+  .tiktok-text {
+    position: absolute;
+    left: 0; right: 0;
     text-align: center;
-    padding: 0 18px 110px;
+    padding: 0 18px;
     font-weight: 900;
-    font-size: 27px;
+    font-size: 26px;
     line-height: 1.2;
     color: #fff;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.3px;
     text-shadow:
-      -2px -2px 0 #000, 2px -2px 0 #000,
-      -2px 2px 0 #000, 2px 2px 0 #000,
-      0 4px 12px rgba(0,0,0,0.6);
-    text-transform: lowercase;
+      -2px -2px 0 #000,  2px -2px 0 #000,
+      -2px  2px 0 #000,  2px  2px 0 #000,
+      0 0 20px rgba(0,0,0,0.5);
   }
-  .ui {
+  .top { top: 22%; }
+  .mid { top: 36%; }
+
+  /* Number highlight */
+  .num { color: #4ADE80; }
+
+  /* Bottom UI bar */
+  .ui-bar {
     position: absolute; bottom: 0; left: 0; right: 0;
-    padding: 14px 18px;
-    font-size: 12px; color: #cfcdc7;
-    background: linear-gradient(transparent, rgba(0,0,0,0.75));
+    padding: 10px 14px 14px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.82));
+    font-size: 11.5px; color: #ccc;
+    line-height: 1.5;
   }
-  .handle { font-weight: 800; color: #fff; }
-  .label { text-align: center; margin-top: 14px; font-size: 13.5px; color: #8a8782; max-width: 270px; line-height: 1.5; }
-  .label strong { color: #F2F0EB; }
-  .col { display: flex; flex-direction: column; align-items: center; }
+  .handle { font-weight: 800; color: #fff; font-size: 13px; }
+  .caption { color: #aaa; font-size: 11px; margin-top: 2px; }
+
+  /* Labels under phone */
+  .tag {
+    font-size: 11px; font-weight: 700; letter-spacing: 0.5px;
+    text-transform: uppercase; color: #888;
+  }
+  .desc {
+    font-size: 13px; color: #444; max-width: 260px;
+    text-align: center; line-height: 1.5;
+  }
   .vo {
-    margin-top: 8px; font-style: italic; font-size: 12.5px; color: #6e6b65;
-    max-width: 260px; text-align: center;
+    font-size: 12px; color: #999; max-width: 250px;
+    text-align: center; font-style: italic; line-height: 1.5;
+  }
+
+  /* Simulated "hands" detail */
+  .hands {
+    position: absolute;
+    bottom: 130px; left: 50%;
+    transform: translateX(-50%);
+    font-size: 42px; opacity: 0.35;
   }
 </style>
 </head>
 <body>
 
-<h1>KRONEKAOS</h1>
-<p class="sub">absurde visuals · deadpan voiceover · ekte tips — konsept-board, visualsene lages i Higgsfield (Kling 3.0)</p>
+<h1>Faceless finansinfluencer</h1>
+<p class="sub">Personlig sparereise · ekte tall · voiceover + tekst-overlay · Higgsfield B-roll åpner</p>
 
 <div class="row">
 
+  <!-- POST 1: RESULTAT -->
   <div class="col">
-    <div class="phone bg1">
-      <div class="scene">🫎</div>
-      <div class="coins" style="top:8%; left:18%">🪙</div>
-      <div class="coins" style="top:16%; left:64%">🪙</div>
-      <div class="coins" style="top:28%; left:38%">🪙</div>
-      <div class="coins" style="top:12%; left:82%">🪙</div>
-      <div class="overlay">dette er en elg</div>
-      <div class="ui"><span class="handle">@kronekaos</span> · elgen sparer ikke. du kan.</div>
+    <div class="phone bg-portfolio">
+      <!-- Fake rising chart -->
+      <div class="chart">
+        <svg viewBox="0 0 220 100" fill="none">
+          <polyline points="0,90 30,80 60,65 90,55 120,40 150,28 180,15 220,8"
+            stroke="#4ADE80" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9"/>
+          <polyline points="0,90 30,80 60,65 90,55 120,40 150,28 180,15 220,8 220,100 0,100"
+            fill="url(#g1)" opacity="0.25"/>
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4ADE80"/>
+              <stop offset="100%" stop-color="transparent"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="tiktok-text top">
+        <span class="num">100 842 kr</span><br>på ett år
+      </div>
+      <div class="tiktok-text mid" style="top:52%; font-size:20px; font-weight:700; color:#ccc;">
+        uten å jobbe ekstra
+      </div>
+      <div class="ui-bar">
+        <div class="handle">@[kontoen din]</div>
+        <div class="caption">sparte 6 500/mnd. her er hva som skjedde. #sparing #fond</div>
+      </div>
     </div>
-    <p class="label"><strong>Post 1 · Renters rente</strong><br>Elg i fjord, gullmynter regner. Elgen bryr seg ikke.</p>
-    <p class="vo">«Dette er en elg. Elgen har ingen plan. Du er ikke en elg.»</p>
+    <div class="tag">Post 1 · Resultat</div>
+    <div class="desc">Higgsfield: close-up av telefon med grønn portefølje-kurve. Ekte tall, personlig fortelling.</div>
+    <div class="vo">«For ett år siden hadde jeg null kr i fond. I dag har jeg over 100 000.»</div>
   </div>
 
+  <!-- POST 2: FEIL -->
   <div class="col">
-    <div class="phone bg2">
-      <div class="scene">🪓</div>
-      <div class="coins" style="bottom:35%; left:30%; font-size:30px;">🕯️</div>
-      <div class="coins" style="bottom:32%; right:26%; font-size:34px;">📄</div>
-      <div class="overlay">plyndret 3 kongedømmer.<br>fikk aldri skattefradrag.</div>
-      <div class="ui"><span class="handle">@kronekaos</span> · vikingen valgte feil århundre</div>
+    <div class="phone bg-mistake">
+      <div class="hands">🙆</div>
+      <div class="tiktok-text top" style="top:20%;">
+        jeg mistet<br><span class="num" style="color:#f87171;">14 000 kr</span>
+      </div>
+      <div class="tiktok-text" style="top:44%; font-size:19px; font-weight:700; color:#ddd;">
+        fordi ingen<br>fortalte meg dette
+      </div>
+      <div class="ui-bar">
+        <div class="handle">@[kontoen din]</div>
+        <div class="caption">BSU-feilen de fleste gjør. del med noen som trenger det. #bsu #sparing</div>
+      </div>
     </div>
-    <p class="label"><strong>Post 2 · BSU</strong><br>Viking ved kontorpult i tomt bankhvelv, fyller ut skjemaer i stearinlys.</p>
-    <p class="vo">«Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag. Det får du.»</p>
+    <div class="tag">Post 2 · Feil jeg gjorde</div>
+    <div class="desc">Personlig feil som hook. Rød highlight på tapet beløp. Sterkeste engasjement-format.</div>
+    <div class="vo">«Jeg var 24, sparte på brukskonto. Ingen fortalte meg om BSU.»</div>
   </div>
 
+  <!-- POST 3: KONVERTERING -->
   <div class="col">
-    <div class="phone bg3">
-      <div class="scene">💤</div>
-      <div class="coins" style="bottom:38%; left:22%; font-size:30px;">💶</div>
-      <div class="coins" style="bottom:34%; right:20%; font-size:30px;">🛏️</div>
-      <div class="overlay">pengene dine.<br>de sover.</div>
-      <div class="ui"><span class="handle">@kronekaos</span> · #reklame · kode i bio = 300 kr til oss begge</div>
+    <div class="phone bg-system">
+      <div class="tiktok-text top" style="top:18%; font-size:22px;">
+        oppsettet jeg bruker<br>
+        <span style="font-size:17px; font-weight:600; color:#aaa;">for å ikke tenke på penger</span>
+      </div>
+      <div class="tiktok-text" style="top:42%;">
+        10 % → høyrente<br>
+        <span class="num">resten → fond</span>
+      </div>
+      <div class="tiktok-text" style="top:60%; font-size:17px; color:#aaa; font-weight:600;">
+        15 min å sette opp
+      </div>
+      <div class="ui-bar">
+        <div class="handle">@[kontoen din]</div>
+        <div class="caption">#reklame · kode i bio = 300 kr til oss begge hos Kron · #sparing #fond</div>
+      </div>
     </div>
-    <p class="label"><strong>Post 3 · Renter (med Kron)</strong><br>Pengesedler i bittesmå senger i et mørkt bankhvelv. Én snorker.</p>
-    <p class="vo">«Dette er pengene dine. De sover. Til null komma én prosent. Vekk dem.»</p>
+    <div class="tag">Post 3 · Konvertering (1 av 5)</div>
+    <div class="desc">Higgsfield: to telefoner på bord, én sparekonto én fond. Kron nevnes naturlig som «det jeg bruker».</div>
+    <div class="vo">«Jeg bruker Kron til fondsdelen. Koden i bio gir oss begge 300 kr, hvis du vil prøve det.»</div>
   </div>
 
 </div>

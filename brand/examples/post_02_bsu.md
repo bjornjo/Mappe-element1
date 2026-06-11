@@ -1,45 +1,39 @@
-# Post 2: BSU (uten kode — engasjement)
+# Post 2: Feilen jeg gjorde (tillit — ingen kode)
 
-**Konsept:** Vikingen som ikke fikk skattefradrag
-**Varighet:** ~30 sek
-**CTA-type:** Spørsmål til seeren
+**Hook:** Jeg mistet 14 000 kr i skattefradrag fordi ingen fortalte meg dette
+**Varighet:** ~38 sek
+**CTA:** Spørsmål
 
-## Higgsfield-prompt (hovedvisual)
+## Manus (voiceover)
 
-> A viking warrior in full armor sitting alone at a tiny modern office desk inside a dark empty bank vault, filling out paper forms by candlelight, looking defeated, cinematic moody lighting, hyperrealistic, slow push-in
+Jeg var 24, hadde fast jobb og sparte pliktoppfyllende på brukskontoen min.
 
-9:16, 5 sek.
+Ingen fortalte meg om BSU.
 
-## Manus (voiceover — deadpan)
+Jeg fant ut om det da jeg var 27. Da hadde jeg gått glipp av tre år med maksimalt fradrag. Regnestykket er enkelt: 27 500 kr i året gir 2 750 kr rett av skatten. Ganger tre år er det 8 250 kr. Borte. Uten at noen tok dem, jeg bare ikke hentet dem.
 
-Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag.
+BSU gjelder deg som er under 34, betaler skatt, og ikke eier bolig. Du kan spare inntil 27 500 i året og pengene er låst til boligkjøp — men det er uansett der de fleste av oss vil.
 
-Det får du.
-
-Det heter BSU. Du er under 34, du betaler skatt, du sparer inntil 27 500 i året. Staten kutter skatten din med 2 750. Hvert år. For å spare til noe du uansett skal kjøpe.
-
-I tillegg får du bankens beste rente. Vikingen fikk null. Han hadde ikke engang konto.
-
-Eneste krav: pengene skal til bolig, og du kan ikke eie bolig fra før.
-
-Har du BSU, eller er du vikingen?
+Har du BSU allerede, eller gikk du glipp av det på samme måte som meg?
 
 ## Tekst-overlay
 
 | Tid | Tekst |
 |---|---|
-| 0–4s | plyndret 3 kongedømmer |
-| 4–7s | fikk aldri skattefradrag |
-| 7–10s | det får du |
-| 10–16s | BSU: 27 500/år → 2 750 rett av skatten |
-| 16–21s | + bankens beste rente |
-| 21–25s | vikingen hadde ikke engang konto |
-| 25–30s | har du BSU, eller er du vikingen? 👇 |
+| 0–4s | jeg mistet 14 000 kr |
+| 4–7s | fordi ingen fortalte meg dette |
+| 7–12s | 24 år, fast jobb, sparte på brukskonto |
+| 12–16s | ingen fortalte meg om BSU |
+| 16–20s | 27 500/år → 2 750 av skatten |
+| 20–25s | × 3 år = 8 250 kr. Borte. |
+| 25–30s | under 34 + betaler skatt + ikke eier bolig |
+| 30–34s | → BSU |
+| 34–38s | har du det allerede? 👇 |
 
 ## Caption
 
-vikingen valgte feil århundre. #bsu #sparing #viking
+Gikk glipp av tusenvis fordi ingen sa ifra. Del dette med noen som trenger det. #bsu #sparing #skatt
 
 ## ElevenLabs test-tekst
 
-> Denne vikingen plyndret tre kongedømmer. Men han fikk aldri skattefradrag. Det får du. Det heter BSU. Du er under 34, du betaler skatt, du sparer inntil tjuesju tusen fem hundre i året. Staten kutter skatten din med to tusen sju hundre og femti. Hvert år.
+> Jeg var tjuefire, hadde fast jobb, og sparte pliktoppfyllende på brukskontoen min. Ingen fortalte meg om BSU. Jeg fant ut om det da jeg var syvogtyve. Da hadde jeg gått glipp av tre år med maksimalt fradrag.
